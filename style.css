@@ -1,0 +1,200 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap');
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 25px;
+    width: 360px;
+    max-width: 90%;
+    padding: 1.5rem;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+    text-align: center;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+#time {
+    font-size: 2rem;
+    font-weight: 600;
+    color: #00ffcc;
+    text-shadow: 0 0 10px #00ffcc;
+    margin: 0.5rem 0 1rem 0;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    padding: 20px 0;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 255, 204, 0.2);
+}
+
+.image-box {
+    position: relative;
+    width: 100%;
+    height: 180px;
+    overflow: hidden;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 1;
+    transition: opacity 1s ease-in-out;
+}
+
+.image-box img.fade {
+    opacity: 0;
+}
+
+.card button {
+    width: 90%;
+    margin: 0.7rem auto;
+    background: linear-gradient(90deg, #00b4d8, #48cae4);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 0.5rem 0;
+    cursor: pointer;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.card button:hover {
+    background: linear-gradient(90deg, #48cae4, #00b4d8);
+    transform: scale(1.05);
+}
+
+.socials {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 1.3rem 0;
+}
+
+.socials a {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    backdrop-filter: blur(6px);
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 0 8px rgba(0, 255, 204, 0.15);
+    transition: all 0.35s ease;
+    text-decoration: none;
+}
+
+.socials a i {
+    font-size: 20px;
+    transition: transform 0.35s ease, text-shadow 0.35s ease;
+}
+
+.socials a:hover {
+    transform: translateY(-5px) scale(1.1);
+    box-shadow: 0 0 15px rgba(0, 255, 204, 0.4);
+}
+
+.socials a:hover i {
+    transform: scale(1.2);
+    text-shadow: 0 0 12px currentColor;
+}
+
+.socials a.telegram i {
+    color: #74C0FC;
+}
+
+.socials a.facebook i {
+    color: #1877F2;
+}
+
+.socials a.youtube i {
+    color: #FF0000;
+}
+
+.socials a.instagram i {
+    color: #E4405F;
+}
+
+.login-btn {
+    background: linear-gradient(90deg, #9333ea, #c084fc);
+    border: none;
+    padding: 0.8rem 1.2rem;
+    border-radius: 15px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(147, 51, 234, 0.4);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.login-btn a {
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.login-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(147, 51, 234, 0.6);
+}
+
+@media screen and (min-width: 1600px) {
+    .card img {
+        width: 320px;
+        height: 220px;
+    }
+
+    .socials i {
+        font-size: 2.5rem;
+    }
+
+    .card h3 {
+        font-size: 1.8rem;
+    }
+
+    .card p {
+        font-size: 1.1rem;
+    }
+}
+
+@media (min-width: 768px) {
+    .container {
+        width: 480px;
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .card img {
+        height: 220px;
+    }
+}
